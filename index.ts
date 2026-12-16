@@ -7,6 +7,7 @@ import Forms from './forms';
 import Middlewares from './middleware';
 import CliCommands from './cli';
 import { KYCApiDefinition } from './api';
+import env from './env';
 
 /**
  * Reactory KYC Module
@@ -24,6 +25,7 @@ const ReactoryKYCModule: Reactory.Server.IReactoryModule = {
     'reactory-core'
   ],
   priority: 10,
+  env,
   graphDefinitions: GraphqlDefinitions,
   workflows: Workflows,
   forms: Forms,
