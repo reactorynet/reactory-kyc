@@ -196,7 +196,7 @@ KYCRiskScoreSchema.statics = {
   }
 };
 
-const KYCRiskScore: Model<IKYCRiskScoreDocument> = mongoose.model<IKYCRiskScoreDocument>(
+export const KYCRiskScore: Model<IKYCRiskScoreDocument> = mongoose.model<IKYCRiskScoreDocument>(
   'KYCRiskScore',
   KYCRiskScoreSchema,
   'kyc_risk_scores'
